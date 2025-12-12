@@ -1,0 +1,2 @@
+# SIGED.certificado-preparatoria-autenticacion-LORF870818HTSPDR05
+LORF870818HTSPDR05
